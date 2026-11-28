@@ -1,5 +1,12 @@
 # Bender
 
+<p align="center">
+  <a href="https://sonarcloud.io/summary/new_code?id=TaliskerMan_Bender"><img src="https://sonarcloud.io/api/project_badges/measure?project=TaliskerMan_Bender&metric=alert_status" alt="Quality Gate Status"></a>
+  <a href="https://sonarcloud.io/summary/new_code?id=TaliskerMan_Bender"><img src="https://sonarcloud.io/api/project_badges/measure?project=TaliskerMan_Bender&metric=security_rating" alt="Security Rating"></a>
+  <a href="https://sonarcloud.io/summary/new_code?id=TaliskerMan_Bender"><img src="https://sonarcloud.io/api/project_badges/measure?project=TaliskerMan_Bender&metric=reliability_rating" alt="Reliability Rating"></a>
+  <a href="https://sonarcloud.io/summary/new_code?id=TaliskerMan_Bender"><img src="https://sonarcloud.io/api/project_badges/measure?project=TaliskerMan_Bender&metric=sqale_rating" alt="Maintainability Rating"></a>
+</p>
+
 > *"Bite my shiny metal app!"*
 
 **Bender** is a GTK4 + libadwaita Linux workstation dashboard for GNOME. Named after everyone's favourite bending unit from Futurama, it wraps common daily Linux sysadmin tasks into a tabbed GUI, and shows you the output of every command it runs.
